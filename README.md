@@ -103,6 +103,8 @@ python wbc_ai_cheer_assistant.py --src /dev/video8
 **關閉系統：**
 按下鍵盤 `q` 鍵即可關閉系統。
 
+https://github.com/user-attachments/assets/bf000234-cb1b-4ddd-bc21-5e389521618f
+
 ---
 
 ## 未來展望與規劃
@@ -110,3 +112,6 @@ python wbc_ai_cheer_assistant.py --src /dev/video8
 * **擴充全球應援語意庫**：納入更多參賽國（如墨西哥、波多黎各）的文化 Icon，打造全球應援地圖。
 * **自動化賽果名次疊加**：整合即時賽事 API，決賽後切換至「名次模式」，依戰績在球迷頭頂疊加專屬金/銀/銅牌或 CHAMPION 勳章。
 * **賽場互動遊戲化**：設推廣至球場外圍大螢幕，開發即時應援遊戲或虛擬球衣試穿，提升球迷數位參與感。
+
+
+
